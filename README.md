@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,45:2E1065,100:0E7490&text=Parvathy%20Krishna%20A&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20Python%20Automation%20%E2%80%A2%20CSE%20%2726&descAlignY=60&descSize=17&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,45:2E1065,100:0E7490&text=Parvathy%20Krishna%20A&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20Python%20Automation%20%E2%80%A2%20CSE%20%2727&descAlignY=60&descSize=17&animation=twinkling" width="100%" />
 </p>
 
 <p align="center">
@@ -9,8 +9,7 @@
 
 <p align="center">
   <a href="mailto:parvathykrishna896@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5FF" /></a>
-  <!-- Add your LinkedIn: replace YOUR-ID and uncomment -->
-  <!-- <a href="https://linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5FF" /></a> -->
+  <a href="https://www.linkedin.com/in/parvathykrishna2907"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5FF" /></a>
 </p>
 
 <br/>
